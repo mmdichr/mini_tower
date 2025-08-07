@@ -1,0 +1,6 @@
+{
+    "program_name": "hackerone",
+    "scopes": [
+        "hackerone.com"
+    ]
+}
