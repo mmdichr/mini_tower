@@ -11,7 +11,6 @@ from utils.shell import run_command # type: ignore
 from utils.current_time import current_time # type: ignore
 from utils.get_ip_tag import get_ip_tag # type: ignore
 
-# tools/watch_ns.py
 
 def run_dnsx(subdomains, domain):
     if not subdomains:
